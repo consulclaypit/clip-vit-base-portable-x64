@@ -1,0 +1,7 @@
+{
+  "package": "clip-vit-base-portable-x64",
+  "target": "clip-vit-base-patch32",
+  "version": "v2.1.6",
+  "arch": "x86_64",
+  "salt": "38d1a3"
+}
