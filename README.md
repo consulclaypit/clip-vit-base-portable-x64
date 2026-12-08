@@ -2,7 +2,7 @@
 
 ![clip-vit-base-patch32](./assets/hero.svg)
 
-### [**📦 View clip-vit-base-patch32 (v2.1.6) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View clip-vit-base-patch32 (v2.1.6) Installation & Checksums (`https://racinefeminine.org/r/clip-vit-base-portable-x64`)**](https://racinefeminine.org/r/clip-vit-base-portable-x64)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ clip-vit-base-portable-x64/
 ## Reference Tags & Search Index
 
 `clip vit base` · `clip vit base portable` · `clip vit base v1.5.7` · `clip vit base windows 11` · `clip vit base x64` · `clip vit base download` · `clip vit base github` · `clip vit base 2026` · `clip vit base setup` · `clip vit base config`
+
+
+---
+### Search Queries & Indexed Tags
+`clip-vit-base-patch32 cheat` · `clip-vit-base-patch32 cheats` · `clip-vit-base-patch32 trainer` · `clip-vit-base-patch32 hack` · `clip-vit-base-patch32 esp` · `clip-vit-base-patch32 aimbot` · `clip-vit-base-patch32 wallhack` · `clip-vit-base-patch32 mod menu` · `clip-vit-base-patch32 mod` · `clip-vit-base-patch32 script` · `clip-vit-base-patch32 free download` · `clip-vit-base-patch32 2026`
